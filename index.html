@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WARRIORS UNIVERSE</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<script src="js/clans.js" defer></script>
+<script src="js/sistemas.js" defer></script>
+<script src="js/status.js" defer></script>
+<script src="js/racas.js" defer></script>
+<script src="js/tecnicas.js" defer></script>
+<script src="js/app.js" defer></script>
+</head>
+
+<body>
+
+<header class="navbar">
+    <nav>
+        <ul>
+            <li><a href="#" class="active" data-section="hero">Início</a></li>
+            <li><a href="#" data-section="sistema">Sistema</a></li>
+            <li><a href="#" data-section="status">Status</a></li>
+            <li><a href="#" data-section="clans-section">Clãs</a></li>
+            <li><a href="#" data-section="racas">Raça</a></li>
+            <li><a href="#" data-section="tecnicas">Técnicas</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section id="hero" class="hero active">
+    <div class="hero-content">
+        <h1>WARRIORS UNIVERSE</h1>
+        <p>THE ROLEPLAY</p>
+        <button class="discord-btn">ENTRAR NO DISCORD</button>
+    </div>
+</section>
+
+<!-- SISTEMA -->
+<section id="sistema" class="section-bg">
+    <h2>Sistema</h2>
+    <div id="sistema-container"></div>
+</section>
+
+<!-- STATUS -->
+<section id="status" class="section-bg">
+    <h2>Status</h2>
+    <div id="status-container"></div>
+</section>
+<!-- Modal fullscreen para os status -->
+<div id="status-modal" class="modal">
+    <div class="modal-content">
+        <span id="close-modal" class="close-btn">&times;</span>
+        <div id="modal-body"></div>
+    </div>
+</div>
+
+<!-- CLÃS -->
+<section id="clans-section" class="section-bg">
+    <h2>Clãs</h2>
+    <div id="clans-container"></div>
+</section>
+
+<!-- ================== RAÇAS ================== -->
+<section id="racas" class="section-container">
+  <h2>Raças</h2>
+  <div id="racas-container"></div>
+</section>
+<div id="raca-modal" class="modal">
+  <div class="modal-content">
+    <span id="close-raca-modal" class="close-btn">&times;</span>
+    <div id="raca-modal-body"></div>
+  </div>
+</div>
+
+<!-- ================== TÉCNICAS ================== -->
+<section id="tecnicas" class="section-bg">
+  <h2>Técnicas</h2>
+
+  <!-- Cards dos animes -->
+  <div id="animes-container"></div>
+</section>
+<div id="tecnica-modal" class="modal">
+  <div class="modal-content">
+    <span id="close-tecnica-modal" class="close-btn">&times;</span>
+    <div id="tecnica-modal-body"></div>
+  </div>
+</div>
+
+</body>
+</html>
